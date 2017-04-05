@@ -1,3 +1,1 @@
-Welcome to the angular-file-picker wiki!
-
-[API Reference](api-reference)
+### [API Reference](api-reference)
