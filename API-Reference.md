@@ -7,6 +7,9 @@ Transform an HTML element as a file picker. On click, a browser native file dial
 #### @Input() accept: string
 The types of files that the component can select.
 
+#### @Input() multiple: boolean
+Enable/disable the multiple files selection.
+
 #### @Output() filePick: [PickedFile](#pickedfile)
 Event emitted when a file is picked and read.
 
